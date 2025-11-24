@@ -1,0 +1,6 @@
+1 - ayam goreng
+2 - ayam bakar
+3 - ayam gulai
+4 - ayam mentah
+5
+6 - Hidup Jokowi
